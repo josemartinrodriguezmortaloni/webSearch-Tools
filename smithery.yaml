@@ -1,0 +1,29 @@
+# Smithery configuration file: https://smithery.ai/docs/config#smitheryyaml
+
+startCommand:
+  type: stdio
+  configSchema:
+    # JSON Schema defining the configuration options for the MCP.
+    type: object
+    required:
+      - openaiApiKey
+      - firecrawlApiKey
+    properties:
+      openaiApiKey:
+        type: string
+        description: OpenAI API key
+      firecrawlApiKey:
+        type: string
+        description: Firecrawl API key
+      tavilyApiKey:
+        type: string
+        default: ""
+        description: Tavily API key (optional)
+  commandFunction:
+    # A JS function that produces the CLI command based on the given config to start the MCP on stdio.
+    |-
+    (config) => ({ command: 'python', args: ['main.py'], env: { OPENAI_API_KEY: config.openaiApiKey, FIRECRAWL_API_KEY: config.firecrawlApiKey, TAVILY_API_KEY: config.tavilyApiKey } })
+  exampleConfig:
+    openaiApiKey: sk-XXXXXXXXXXXXXXXXXXXXXXXXXXXX
+    firecrawlApiKey: fc_abcdefghijklmnopqrstuvwxyz
+    tavilyApiKey: tvly-XXXXXXXXXXXXXXXX
