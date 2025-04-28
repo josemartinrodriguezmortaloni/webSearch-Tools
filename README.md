@@ -4,6 +4,7 @@
 ![Python Version](https://img.shields.io/badge/python-3.8%2B-blue)
 ![Firecrawl](https://img.shields.io/badge/firecrawl-latest-green)
 ![uv](https://img.shields.io/badge/uv-latest-purple)
+[![smithery badge](https://smithery.ai/badge/@josemartinrodriguezmortaloni/webSearch-Tools)](https://smithery.ai/server/@josemartinrodriguezmortaloni/webSearch-Tools)
 
 A powerful web search and content extraction tool built with Python, leveraging the Firecrawl API for advanced web scraping, searching, and content analysis capabilities.
 
@@ -24,6 +25,14 @@ A powerful web search and content extraction tool built with Python, leveraging 
 - Tavily API key (optional, for additional search capabilities)
 
 ## 🛠️ Installation
+
+### Installing via Smithery
+
+To install WebSearch for Claude Desktop automatically via [Smithery](https://smithery.ai/server/@josemartinrodriguezmortaloni/webSearch-Tools):
+
+```bash
+npx -y @smithery/cli install @josemartinrodriguezmortaloni/webSearch-Tools --client claude
+```
 
 1. Install uv:
 
